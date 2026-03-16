@@ -1,0 +1,32 @@
+=== CDM OCR — releve_compte_CDM.docx ===
+Date       : 2026-03-13 11:41:59
+Pages      : 1
+Confiance  : 99.0%
+Méthode    : direct_extraction
+
+--- CHAMPS BANCAIRES DÉTECTÉS ---
+  🪪 CIN : AB123456
+  📅 Date : 01/03/2025, 31/03/2025, 03/03/2025, 05/03/2025, 10/03/2025, 20/03/2025, 25/03/2025
+  💰 Montant (DH) : 25 430,00 DH, 32 130,00 DH
+  🔢 Montant numérique : 011 500, 25 430,00, 32 130,00, 5 000,00, 30 430,00, 29 980,00, 2 000,00, 27 980,00, 12 500,00, 40 180,00, 8 000,00, 32 180,00
+  📧 Email : agence.centre@creditdumaroc.ma
+
+--- TEXTE EXTRAIT ---
+CRÉDIT DU MAROC — RELEVÉ DE COMPTE
+Agence : Casablanca Centre — Code agence : 011
+Titulaire : M. HASSAN ALAMI
+CIN : AB123456
+IBAN : MA76 2011 5000 0012 3456 7890 1
+RIB : 011 500 0001234567890 12
+Période : 01/03/2025 au 31/03/2025
+Solde initial : 25 430,00 DH
+OPÉRATIONS DU MOIS
+Solde au 31/03/2025 : 32 130,00 DH
+Contact : 0522-123456 | Email : agence.centre@creditdumaroc.ma
+Date | Libellé | Débit (DH) | Crédit (DH) | Solde (DH)
+03/03/2025 | Virement reçu ONCF | 5 000,00 | 30 430,00
+05/03/2025 | Prélèvement EAU LYDEC | 450,00 | 29 980,00
+10/03/2025 | Retrait DAB Casablanca | 2 000,00 | 27 980,00
+20/03/2025 | Salaire SOCIETE GENERALE | 12 500,00 | 40 180,00
+25/03/2025 | Virement émis KARIM IDRISSI | 8 000,00 | 32 180,00
+31/03/2025 | Solde final | 32 130,00

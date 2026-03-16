@@ -1,0 +1,80 @@
+[
+  {
+    "fichier": "formulaire_KYC.png",
+    "succes": true,
+    "timestamp": "2026-03-13 11:41:38",
+    "n_pages": 1,
+    "confiance": 85.3,
+    "champs_cdm": {
+      "Date": [
+        "15/07/1985",
+        "01/03/2025"
+      ],
+      "Montant (DH)": [
+        "18 500,00 DH"
+      ],
+      "Montant numérique": [
+        "011 500",
+        "18 500,00"
+      ]
+    }
+  },
+  {
+    "fichier": "releve_compte_CDM.docx",
+    "succes": true,
+    "timestamp": "2026-03-13 11:41:59",
+    "n_pages": 1,
+    "confiance": 99.0,
+    "champs_cdm": {
+      "CIN": [
+        "AB123456"
+      ],
+      "Date": [
+        "01/03/2025",
+        "31/03/2025",
+        "03/03/2025",
+        "05/03/2025",
+        "10/03/2025",
+        "20/03/2025",
+        "25/03/2025"
+      ],
+      "Montant (DH)": [
+        "25 430,00 DH",
+        "32 130,00 DH"
+      ],
+      "Montant numérique": [
+        "011 500",
+        "25 430,00",
+        "32 130,00",
+        "5 000,00",
+        "30 430,00",
+        "29 980,00",
+        "2 000,00",
+        "27 980,00",
+        "12 500,00",
+        "40 180,00",
+        "8 000,00",
+        "32 180,00"
+      ],
+      "Email": [
+        "agence.centre@creditdumaroc.ma"
+      ]
+    }
+  },
+  {
+    "fichier": "test_extract_ocr.pdf",
+    "succes": true,
+    "timestamp": "2026-03-13 11:42:00",
+    "n_pages": 3,
+    "confiance": 93.4,
+    "champs_cdm": {}
+  },
+  {
+    "fichier": "test_text.png",
+    "succes": true,
+    "timestamp": "2026-03-13 11:43:02",
+    "n_pages": 1,
+    "confiance": 93.2,
+    "champs_cdm": {}
+  }
+]
