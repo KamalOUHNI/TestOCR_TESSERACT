@@ -1,28 +1,8 @@
 [
   {
-    "fichier": "formulaire_KYC.png",
+    "fichier": "releve_compte_Banque.docx",
     "succes": true,
-    "timestamp": "2026-03-13 11:41:38",
-    "n_pages": 1,
-    "confiance": 85.3,
-    "champs_cdm": {
-      "Date": [
-        "15/07/1985",
-        "01/03/2025"
-      ],
-      "Montant (DH)": [
-        "18 500,00 DH"
-      ],
-      "Montant numérique": [
-        "011 500",
-        "18 500,00"
-      ]
-    }
-  },
-  {
-    "fichier": "releve_compte_CDM.docx",
-    "succes": true,
-    "timestamp": "2026-03-13 11:41:59",
+    "timestamp": "2026-03-16 14:22:29",
     "n_pages": 1,
     "confiance": 99.0,
     "champs_cdm": {
@@ -64,7 +44,7 @@
   {
     "fichier": "test_extract_ocr.pdf",
     "succes": true,
-    "timestamp": "2026-03-13 11:42:00",
+    "timestamp": "2026-03-16 14:22:30",
     "n_pages": 3,
     "confiance": 93.4,
     "champs_cdm": {}
@@ -72,7 +52,7 @@
   {
     "fichier": "test_text.png",
     "succes": true,
-    "timestamp": "2026-03-13 11:43:02",
+    "timestamp": "2026-03-16 14:23:52",
     "n_pages": 1,
     "confiance": 93.2,
     "champs_cdm": {}

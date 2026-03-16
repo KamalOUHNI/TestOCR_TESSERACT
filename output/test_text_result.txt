@@ -1,5 +1,5 @@
 === CDM OCR — test_text.png ===
-Date       : 2026-03-13 11:43:02
+Date       : 2026-03-16 14:23:52
 Pages      : 1
 Confiance  : 93.2%
 Méthode    : tesseract_lstm

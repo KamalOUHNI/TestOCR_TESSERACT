@@ -1,5 +1,5 @@
 === CDM OCR — test_extract_ocr.pdf ===
-Date       : 2026-03-13 11:42:00
+Date       : 2026-03-16 14:22:30
 Pages      : 3
 Confiance  : 93.4%
 Méthode    : tesseract_lstm

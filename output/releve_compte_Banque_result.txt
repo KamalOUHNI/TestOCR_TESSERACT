@@ -1,5 +1,5 @@
-=== CDM OCR — releve_compte_CDM.docx ===
-Date       : 2026-03-13 11:41:59
+=== CDM OCR — releve_compte_Banque.docx ===
+Date       : 2026-03-16 14:22:29
 Pages      : 1
 Confiance  : 99.0%
 Méthode    : direct_extraction
@@ -12,7 +12,7 @@ Méthode    : direct_extraction
   📧 Email : agence.centre@creditdumaroc.ma
 
 --- TEXTE EXTRAIT ---
-CRÉDIT DU MAROC — RELEVÉ DE COMPTE
+Banque — RELEVÉ DE COMPTE
 Agence : Casablanca Centre — Code agence : 011
 Titulaire : M. HASSAN ALAMI
 CIN : AB123456
