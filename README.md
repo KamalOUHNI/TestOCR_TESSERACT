@@ -82,7 +82,6 @@ cdm-ocr-demo/
 
 ## Conformité réglementaire
 
-- ✅ 100% local — aucune donnée ne quitte l'infrastructure CDM
-- ✅ Conforme Loi n° 05-20 (données C3/C4 sur territoire national)
+- ✅ 100% local
 - ✅ Licence Apache 2.0 — usage commercial bancaire autorisé
 - ✅ Audit trail : chaque extraction est horodatée et sauvegardée
